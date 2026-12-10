@@ -1,8 +1,11 @@
-{:deps  {}
+{:deps  {outskirtslabs/bb-tasks
+         {:git/url "https://github.com/outskirtslabs/bb-tasks"
+          :git/sha "530c28d07af097e27a7118fdae823cc532bca76c"}}
  :paths []
  :tasks {:requires         ([clojure.string :as str]
                             [clojure.pprint :refer [print-table]]
-                            [babashka.tasks :refer [shell]])
+                            [babashka.tasks :refer [shell]]
+                            [ol.bb-tasks.deps-list :as deps-list])
          :init             (do (def paths ["src" "test"]))
          dev
          {:doc  "Start a local development server"
@@ -22,11 +25,11 @@
 
          prep
          {:doc  "Prepare Clojure dependencies"
-          :task (apply clojure "-X:deps prep :aliases '[:dev :kaocha]'")}
+          :task (clojure "-X:deps prep :aliases '[:dev :kaocha]'")}
 
-         deps-tree
-         {:doc  "Show dependency tree"
-          :task (clojure "-X:deps tree :aliases '[:dev]'")}
+         deps
+         {:doc  "Inspect dependencies: bb deps; bb deps flat; bb deps why DEPENDENCY"
+          :task (apply deps-list/-main *command-line-args*)}
 
          lint:copy-configs
          {:doc  "Copy clj-kondo configs from dependencies"
