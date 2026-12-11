@@ -1,5 +1,12 @@
 {
-  "git": {},
+  "git": {
+    "outskirtslabs/bb-tasks/efccaf815b98872f1b7729646a07de2455b6e533": {
+      "common_dir": "https/github.com/outskirtslabs/bb-tasks",
+      "rev": "efccaf815b98872f1b7729646a07de2455b6e533",
+      "sha256": "0j9bdc8wsr2mjpnp7gb1n9hjh1wszi1xnk4ii487fdfpa3rnnrki",
+      "url": "https://github.com/outskirtslabs/bb-tasks"
+    }
+  },
   "maven": {
     "aero/aero/1.1.6/aero-1.1.6.jar": {
       "sha256": "f4b0a9272da50c8091c5529c9fe355c47234f1eeb95fe92296e2c23f787f3d22"
@@ -886,11 +893,11 @@
     "org/clojure/clojure/1.12.5/clojure-1.12.5.pom": {
       "sha256": "278c51d977c1968493d8d4cb0c5c60e2cb2550d60485c3813cf161e56af68858"
     },
-    "org/clojure/clojure/1.12.7/clojure-1.12.7.jar": {
-      "sha256": "97dd1a679d96c426133b4e4b7d39ee1ad8c49ad7ef5c5d7aaf691b56e6af8f0a"
+    "org/clojure/clojure/1.12.8/clojure-1.12.8.jar": {
+      "sha256": "7fbd2337e34ac57cb501d1b2238ca2544535e2cd62de271d3800f8d2afcfffb7"
     },
-    "org/clojure/clojure/1.12.7/clojure-1.12.7.pom": {
-      "sha256": "8c03f6c3ad2788015aa82ec182b33deaacaf43370791e6b50e5ba384c31ab72b"
+    "org/clojure/clojure/1.12.8/clojure-1.12.8.pom": {
+      "sha256": "ae6a264ba1e49a550b76c6f7f17591c97197c5a51b4ad78a5274cc69b7248c2d"
     },
     "org/clojure/core.async/1.8.741/core.async-1.8.741.jar": {
       "sha256": "288489a4f0e580f43e1913cba842b32959ef01e2d1bc3a01db2e97c79c9c655a"
@@ -1024,17 +1031,17 @@
     "org/clojure/tools.cli/1.4.256/tools.cli-1.4.256.pom": {
       "sha256": "fea131dc677622188e612abe45e892a1ca4598bef0f14465d38ba5d58f7ea9de"
     },
-    "org/clojure/tools.deps.cli/0.32.167/tools.deps.cli-0.32.167.jar": {
-      "sha256": "7fc76069ddc1d4edcbe400b95f99e4d6bee1d965ee034b26ff68ba4949d6fd8f"
+    "org/clojure/tools.deps.cli/0.33.172/tools.deps.cli-0.33.172.jar": {
+      "sha256": "f4f3cb42294df67f956a269b9251fb30d8b88e4733e14fc396d54a21723ecef3"
     },
-    "org/clojure/tools.deps.cli/0.32.167/tools.deps.cli-0.32.167.pom": {
-      "sha256": "20089a9fb3517f7f76f758d2ec4a21099b6f14cb8cb51df7988da987a1a38fde"
+    "org/clojure/tools.deps.cli/0.33.172/tools.deps.cli-0.33.172.pom": {
+      "sha256": "ca389276d900ddd55173547fd0c03af6471137fb2f79953376b0e683e656ffea"
     },
-    "org/clojure/tools.deps.edn/0.10.63/tools.deps.edn-0.10.63.jar": {
-      "sha256": "1d7bc40c204fee39c688e60e8c47c6dc00ed6616464ddcab08ac144ef2d903ae"
+    "org/clojure/tools.deps.edn/0.11.67/tools.deps.edn-0.11.67.jar": {
+      "sha256": "da363d54f433316b116bd888f097be3507449049d84a04e7dbd1e98e0d1e335c"
     },
-    "org/clojure/tools.deps.edn/0.10.63/tools.deps.edn-0.10.63.pom": {
-      "sha256": "88d71ba9c2a6bf11c6f58a2e10c9d0aacf71cac93a08a3b09bdf40bfe2a87066"
+    "org/clojure/tools.deps.edn/0.11.67/tools.deps.edn-0.11.67.pom": {
+      "sha256": "56faec569921badf22cb01feb7de9cbe2d89020624d01efd521d98f83e469def"
     },
     "org/clojure/tools.deps.edn/0.9.27/tools.deps.edn-0.9.27.jar": {
       "sha256": "d1e40c612a60f3afb025f60ebbbffac7f926c0aaf046c204755f207376ed509f"
@@ -1060,11 +1067,11 @@
     "org/clojure/tools.deps/0.31.1629/tools.deps-0.31.1629.pom": {
       "sha256": "443db08e624a5be92f4f15d369b82930cb1c3252c6a14dcbd01287dc9ec49afc"
     },
-    "org/clojure/tools.deps/0.32.1650/tools.deps-0.32.1650.jar": {
-      "sha256": "5017ef6ee2c159446629791af39b8e41fa476b05b75c1f9bf7aefc0eafb14d84"
+    "org/clojure/tools.deps/0.33.1655/tools.deps-0.33.1655.jar": {
+      "sha256": "94b334becf219d40f222fe8fa560cd54c662d58d612c31969d14a08a79be2aba"
     },
-    "org/clojure/tools.deps/0.32.1650/tools.deps-0.32.1650.pom": {
-      "sha256": "a8f37de262aba55c900c073e008558e066e7a7bc3da785dffe588bac10cf99b5"
+    "org/clojure/tools.deps/0.33.1655/tools.deps-0.33.1655.pom": {
+      "sha256": "4234eab25e0e203f90aecd9004128e1eec1c237baf21b3a14ee796272cb89af8"
     },
     "org/clojure/tools.gitlibs/2.6.217/tools.gitlibs-2.6.217.jar": {
       "sha256": "508b27e12f0609e61046496f7ecfee2b364698763c5754e33b3e78781b69a286"

@@ -8,11 +8,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1792515509,
-        "narHash": "sha256-jjAiLHo+1U0RMbQ9MI4OP6A8sVR64MUjm3Gukfg5GDQ=",
+        "lastModified": 1796407598,
+        "narHash": "sha256-U43s66JAPToZeX3E6Bs6s41utsHd68j/E66XtbzriDY=",
         "owner": "outskirtslabs",
         "repo": "clojure-nix-locker-helpers",
-        "rev": "7f34cd4845bbb36c51950df290da7f90beef7845",
+        "rev": "b3a738d13e3429c29578d3ae223420c148d0a51f",
         "type": "github"
       },
       "original": {
@@ -30,15 +30,16 @@
         ]
       },
       "locked": {
-        "lastModified": 1767628431,
-        "narHash": "sha256-9JHKdlgDspXbBTE9b+bYYBMfXzBwHMUymY9DUHIvZrQ=",
-        "owner": "bevuta",
+        "lastModified": 1796406547,
+        "narHash": "sha256-GXSiVaYrjF7nhOSdtsaCACi4ddmoEsTf22boIOie3Bw=",
+        "owner": "Ramblurr",
         "repo": "clojure-nix-locker",
-        "rev": "d706ad2804bf8237a61171757b44783042bc9fee",
+        "rev": "a5b46b0221c8c4d8db6989fb4847410feef56b4d",
         "type": "github"
       },
       "original": {
-        "owner": "bevuta",
+        "owner": "Ramblurr",
+        "ref": "outskirtslabs",
         "repo": "clojure-nix-locker",
         "type": "github"
       }
@@ -54,11 +55,11 @@
         "treefmt-nix": "treefmt-nix"
       },
       "locked": {
-        "lastModified": 1795592281,
-        "narHash": "sha256-oLF5J2sZRQiQd4VvM87l046QAvV3/ugpB38fZY68bII=",
+        "lastModified": 1796903442,
+        "narHash": "sha256-7jmzZ2uLsJTxvLv3J31joGtx863CiVzLRz7QGLz9jK8=",
         "owner": "ramblurr",
         "repo": "nix-devenv",
-        "rev": "536519ae1341033b81f41486705625cf26ee165c",
+        "rev": "f8d50c8b6821d38d7ed1461036ebf3756434fdb9",
         "type": "github"
       },
       "original": {
@@ -179,11 +180,11 @@
     },
     "nixpkgs_2": {
       "locked": {
-        "lastModified": 1795358412,
-        "narHash": "sha256-/DhVJDgVfJt03NPteRs5TEcYc/uJBh5Zio0T23bQ16Y=",
+        "lastModified": 1796943713,
+        "narHash": "sha256-L/EnkOXNhPmfwE+MZshYI8azNxv7wqS8O2yJDpvGPN8=",
         "owner": "ramblurr",
         "repo": "nixpkgs",
-        "rev": "b7f9f253b85074e7dbc19e642598cb895960fc00",
+        "rev": "922e221063d63a9094e44cf74b8f111cfc51611b",
         "type": "github"
       },
       "original": {
